@@ -1,7 +1,73 @@
 {
-  "built_at": "2026-12-01",
+  "built_at": "2026-12-02",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
+    {
+      "slug": "온습도계-겨울-실내-적정-온도-습도-40-60-유지-배치법-fc03e09e",
+      "topic": "온습도계 겨울 실내 적정 온도·습도 40~60% 유지 배치법",
+      "title": "겨울철 습도 관리와 창문 결로, 어떻게 조절할까요?",
+      "keywords": [
+        "온습도계 겨울 실내 적정 온도·습도 40~60% 유지 배치법",
+        "온습도계",
+        "겨울실내습도",
+        "겨울적정온도",
+        "습도계위치",
+        "가습기관리",
+        "결로예방",
+        "실내환기",
+        "난방습도"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/온습도계-겨울-실내-적정-온도-습도-40-60-유지-배치법-fc03e09e.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-02-info-온습도계",
+      "episode_dir": ""
+    },
+    {
+      "slug": "경량패딩-세탁법-얇은-겉감-손상-막는-중성세제-세탁-40e26fe0",
+      "topic": "경량패딩 세탁법 얇은 겉감 손상 막는 중성세제 세탁",
+      "title": "경량패딩 세탁법, 지퍼 잠그기와 세탁기 뭉침 주의점",
+      "keywords": [
+        "경량패딩 세탁법 얇은 겉감 손상 막는 중성세제 세탁",
+        "경량패딩 세탁법",
+        "경량패딩세탁법",
+        "경량패딩세탁",
+        "경량패딩세탁기",
+        "패딩물세탁",
+        "다운세탁법",
+        "중성세제세탁",
+        "패딩뭉침풀기",
+        "겨울옷관리"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/경량패딩-세탁법-얇은-겉감-손상-막는-중성세제-세탁-40e26fe0.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-02-info-경량패딩-세탁법",
+      "episode_dir": ""
+    },
+    {
+      "slug": "암막커튼-8bd34ea7",
+      "topic": "암막커튼",
+      "title": "겨울 안방·원룸 우풍 차단 단열 암막커튼 4종, 창 크기별 고르기 전 볼 차이",
+      "keywords": [
+        "암막커튼",
+        "커튼",
+        "가림막커튼",
+        "쉬폰커튼",
+        "방한커튼",
+        "단열커튼",
+        "우풍차단",
+        "원룸커튼"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/암막커튼-8bd34ea7.html",
+      "has_affiliate": true,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-02-blackout-thermal-curtain-compare",
+      "episode_dir": ""
+    },
     {
       "slug": "겨울철-보일러-사용법-실내-온돌-외출-모드별-3가지-설정-기준-913bc4d6",
       "topic": "겨울철 보일러 사용법 실내·온돌·외출 모드별 3가지 설정 기준",
