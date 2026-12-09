@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-09",
+  "built_at": "2026-12-10",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
     {
@@ -41,7 +41,7 @@
       ],
       "url": "https://jhoshim89.github.io/sosofind-portal/topics/설거지-겨울-온수-가스비-줄이고-기름때-빼는-4가지-요령-f3beaf50.html",
       "has_affiliate": false,
-      "blog_url": "",
+      "blog_url": "https://blog.naver.com/soso_find2026/224510226695",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-07-info-설거지",
       "episode_dir": ""
@@ -722,6 +722,26 @@
       "youtube_url": "https://www.youtube.com/shorts/GfWhmJTqcVk",
       "post_dir": "",
       "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-03-김치-냉장고-보관"
+    },
+    {
+      "slug": "고구마-보관-0cd2ba56",
+      "topic": "고구마 보관",
+      "title": "사 둔 고구마가 자꾸 썩나요? 두는 곳부터 보세요",
+      "keywords": [
+        "고구마 보관",
+        "고구마보관",
+        "고구마보관법",
+        "고구마",
+        "겨울살림",
+        "식재료보관",
+        "살림팁"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/고구마-보관-0cd2ba56.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "https://www.youtube.com/shorts/jPlacbgLASE",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-06-고구마-보관"
     },
     {
       "slug": "밤-쉽게-까기-54a0e631",
