@@ -1,7 +1,29 @@
 {
-  "built_at": "2026-12-14",
+  "built_at": "2026-12-15",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
+    {
+      "slug": "보일러-온도조절기-배터리-방전-시-난방-안-될-때-확인할-3가지-b9e632f7",
+      "topic": "보일러 온도조절기 배터리 방전 시 난방 안 될 때 확인할 3가지",
+      "title": "RC620 난방이 안 될 때 확인할 실수 3가지",
+      "keywords": [
+        "보일러 온도조절기 배터리 방전 시 난방 안 될 때 확인할 3가지",
+        "온도조절기",
+        "보일러온도조절기",
+        "바닥난방",
+        "난방안될때",
+        "온도조절기배터리",
+        "온돌난방",
+        "각방밸브",
+        "보일러점검"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/보일러-온도조절기-배터리-방전-시-난방-안-될-때-확인할-3가지-b9e632f7.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-15-info-온도조절기",
+      "episode_dir": ""
+    },
     {
       "slug": "이염방지시트-겨울-짙은-색-니트-같이-빨-때-쓰는-기준-3가지-713f0b7e",
       "topic": "이염방지시트 겨울 짙은 색 니트 같이 빨 때 쓰는 기준 3가지",
@@ -62,7 +84,7 @@
       ],
       "url": "https://jhoshim89.github.io/sosofind-portal/topics/무드등-672e039f.html",
       "has_affiliate": true,
-      "blog_url": "",
+      "blog_url": "https://blog.naver.com/soso_find2026/224516031681",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-12-mood-light-bedside-guide",
       "episode_dir": ""
