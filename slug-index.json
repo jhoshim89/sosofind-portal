@@ -1,7 +1,29 @@
 {
-  "built_at": "2026-12-15",
+  "built_at": "2026-12-16",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
+    {
+      "slug": "집청소-연말-대청소-구역별-순서-3단계로-나누는-방법-abfc86fc",
+      "topic": "집청소 연말 대청소 구역별 순서 3단계로 나누는 방법",
+      "title": "집청소 연말 대청소, 주방·욕실부터 하면 순서 꼬이는 이유",
+      "keywords": [
+        "집청소 연말 대청소 구역별 순서 3단계로 나누는 방법",
+        "집청소",
+        "청소",
+        "원룸청소",
+        "거주청소",
+        "연말대청소",
+        "대청소순서",
+        "곰팡이예방",
+        "청소순서"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/집청소-연말-대청소-구역별-순서-3단계로-나누는-방법-abfc86fc.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-16-info-집청소",
+      "episode_dir": ""
+    },
     {
       "slug": "보일러-온도조절기-배터리-방전-시-난방-안-될-때-확인할-3가지-b9e632f7",
       "topic": "보일러 온도조절기 배터리 방전 시 난방 안 될 때 확인할 3가지",
@@ -19,7 +41,7 @@
       ],
       "url": "https://jhoshim89.github.io/sosofind-portal/topics/보일러-온도조절기-배터리-방전-시-난방-안-될-때-확인할-3가지-b9e632f7.html",
       "has_affiliate": false,
-      "blog_url": "",
+      "blog_url": "https://blog.naver.com/soso_find2026/224517480574",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-15-info-온도조절기",
       "episode_dir": ""
@@ -834,6 +856,25 @@
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-11-16-custom-topic",
       "episode_dir": ""
+    },
+    {
+      "slug": "귤-보관-2fd78904",
+      "topic": "귤 보관",
+      "title": "박스 귤에 상한 귤 그대로 두셨나요? 옆 귤도 상해요",
+      "keywords": [
+        "귤 보관",
+        "귤",
+        "귤보관법",
+        "박스귤",
+        "신문지활용",
+        "겨울과일"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/귤-보관-2fd78904.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "https://www.youtube.com/shorts/2TdKY_ixw5c",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-15-귤-보관"
     },
     {
       "slug": "무-보관-e699600a",
