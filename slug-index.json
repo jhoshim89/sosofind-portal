@@ -1,7 +1,51 @@
 {
-  "built_at": "2026-12-19",
+  "built_at": "2026-12-20",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
+    {
+      "slug": "배관-보온재-한파-전-선택-은박과-고무발포-2가지-차이-616fa638",
+      "topic": "배관 보온재 한파 전 선택, 은박과 고무발포 2가지 차이",
+      "title": "배관 보온재, 은박과 고무발포 중 한파 전에 뭘 감아야 할까요?",
+      "keywords": [
+        "배관 보온재 한파 전 선택, 은박과 고무발포 2가지 차이",
+        "배관 보온재",
+        "은박보온재",
+        "고무발포보온재",
+        "파이프 보온재",
+        "수도관 동파 방지",
+        "배관 결로 방지",
+        "계량기 보온",
+        "겨울철 동파 예방"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/배관-보온재-한파-전-선택-은박과-고무발포-2가지-차이-616fa638.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-20-info-배관-보온재",
+      "episode_dir": ""
+    },
+    {
+      "slug": "커피머신-추천-157f8ff5",
+      "topic": "커피머신 추천",
+      "title": "자동 vs 반자동 뭐가 다를까? 겨울 홈카페 가정용 커피머신 추천 5종 선택 기준",
+      "keywords": [
+        "커피머신 추천",
+        "커피머신추천",
+        "원두커피머신",
+        "자동커피머신",
+        "수동커피머신",
+        "가정용커피머신",
+        "겨울홈카페",
+        "캡슐커피머신",
+        "에스프레소머신"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/커피머신-추천-157f8ff5.html",
+      "has_affiliate": true,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-20-home-coffee-machine-type-comparison",
+      "episode_dir": ""
+    },
     {
       "slug": "에어프라이어-종이호일-겨울-고구마-군밤-구울-때-화재-막는-3가지-a2ad65d1",
       "topic": "에어프라이어 종이호일 겨울 고구마·군밤 구울 때 화재 막는 3가지 기준",
@@ -42,7 +86,7 @@
       ],
       "url": "https://jhoshim89.github.io/sosofind-portal/topics/제로웨이스트-겨울-주방-일회용품-줄이는-생활-습관-5가지-정리-af2299aa.html",
       "has_affiliate": false,
-      "blog_url": "",
+      "blog_url": "https://blog.naver.com/soso_find2026/224523057429",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-17-info-제로웨이스트",
       "episode_dir": ""
@@ -901,6 +945,25 @@
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-11-16-custom-topic",
       "episode_dir": ""
+    },
+    {
+      "slug": "수도-동파-예방-0d2de043",
+      "topic": "수도 동파 예방",
+      "title": "싱크대 문 닫고 수도 꽉 잠그고 주무시나요? 동파 위험해요",
+      "keywords": [
+        "수도 동파 예방",
+        "동파예방",
+        "수도동파",
+        "겨울살림",
+        "보온재",
+        "계량기"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/수도-동파-예방-0d2de043.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "https://www.youtube.com/shorts/emJMFopXuMA",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-19-수도-동파-예방"
     },
     {
       "slug": "난방비-아끼는-보일러-설정-3de92904",
