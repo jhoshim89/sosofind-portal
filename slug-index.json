@@ -1,7 +1,30 @@
 {
-  "built_at": "2026-12-21",
+  "built_at": "2026-12-22",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
+    {
+      "slug": "수도-동파-온도-기준-영하-5도-물-틀어두는-양과-해빙-3단계-15eb9ec4",
+      "topic": "수도 동파 온도 기준 영하 5도, 물 틀어두는 양과 해빙 3단계",
+      "title": "수도 동파 온도 기준 영하 5도면 물을 바로 틀어둬야 할까요?",
+      "keywords": [
+        "수도 동파 온도 기준 영하 5도, 물 틀어두는 양과 해빙 3단계",
+        "수도 동파 온도 기준",
+        "수도동파온도기준",
+        "수도동파기온",
+        "수도동파예방",
+        "수도동파수리",
+        "수도동파방지열선",
+        "수도계량기동파",
+        "수도동파해빙",
+        "겨울철수도관리"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/수도-동파-온도-기준-영하-5도-물-틀어두는-양과-해빙-3단계-15eb9ec4.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-22-info-수도-동파-온도-기준",
+      "episode_dir": ""
+    },
     {
       "slug": "스마트체중계-겨울철-체지방-측정-오차-줄이는-3가지-조건-4f1bfe11",
       "topic": "스마트체중계 겨울철 체지방 측정 오차 줄이는 3가지 조건",
@@ -19,7 +42,7 @@
       ],
       "url": "https://jhoshim89.github.io/sosofind-portal/topics/스마트체중계-겨울철-체지방-측정-오차-줄이는-3가지-조건-4f1bfe11.html",
       "has_affiliate": false,
-      "blog_url": "",
+      "blog_url": "https://blog.naver.com/soso_find2026/224525492635",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-21-info-스마트체중계",
       "episode_dir": ""
