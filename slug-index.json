@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-23",
+  "built_at": "2026-12-24",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
     {
@@ -1012,6 +1012,66 @@
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-11-16-custom-topic",
       "episode_dir": ""
+    },
+    {
+      "slug": "마늘-보관-681ef898",
+      "topic": "마늘 보관",
+      "title": "한꺼번에 손질한 마늘, 전부 냉동실에 넣으세요?",
+      "keywords": [
+        "마늘 보관",
+        "마늘보관",
+        "마늘보관법",
+        "깐마늘보관",
+        "다진마늘보관",
+        "마늘냉동보관",
+        "식재료보관"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/마늘-보관-681ef898.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-25-마늘-보관"
+    },
+    {
+      "slug": "운동화-세탁-74b1fc1a",
+      "topic": "운동화 세탁",
+      "title": "운동화 솔질할 때 나온 거품, 그냥 두시나요?",
+      "keywords": [
+        "운동화 세탁",
+        "운동화세탁",
+        "흰운동화세탁",
+        "운동화빠는법",
+        "신발세척",
+        "운동화관리",
+        "세탁꿀팁"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/운동화-세탁-74b1fc1a.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-24-운동화-세탁"
+    },
+    {
+      "slug": "탄-냄비-닦기-e093f74b",
+      "topic": "탄 냄비 닦기",
+      "title": "탄 냄비 닦을 때 철수세미부터 찾으시나요?",
+      "keywords": [
+        "탄 냄비 닦기",
+        "탄냄비",
+        "탄냄비닦기",
+        "냄비세척",
+        "베이킹소다",
+        "식초",
+        "주방청소"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/탄-냄비-닦기-e093f74b.html",
+      "has_affiliate": false,
+      "blog_url": "",
+      "youtube_url": "",
+      "post_dir": "",
+      "episode_dir": "/Users/js-mac/Projects/contest-agent/senior-shorts/episodes/2026-12-23-탄-냄비-닦기"
     },
     {
       "slug": "니트-보풀-제거-76a7c274",
