@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-28",
+  "built_at": "2026-12-29",
   "base_url": "https://jhoshim89.github.io/sosofind-portal",
   "entries": [
     {
@@ -44,6 +44,27 @@
       "blog_url": "",
       "youtube_url": "",
       "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-23-info-커피머신-청소",
+      "episode_dir": ""
+    },
+    {
+      "slug": "연말-대청소-8f824465",
+      "topic": "연말 대청소",
+      "title": "연말 대청소 때 락스 소독까지 해야 하는 건 아니에요",
+      "keywords": [
+        "연말 대청소",
+        "집안 청소",
+        "락스 사용법",
+        "소독과 세정",
+        "청소 환기",
+        "세정제 사용법",
+        "생활 살림",
+        "실내 공기"
+      ],
+      "url": "https://jhoshim89.github.io/sosofind-portal/topics/연말-대청소-8f824465.html",
+      "has_affiliate": false,
+      "blog_url": "https://blog.naver.com/soso_find2026/224534270658",
+      "youtube_url": "",
+      "post_dir": "/Users/js-mac/Projects/contest-agent/sns-automation/posts/2026-12-23-info-연말-대청소",
       "episode_dir": ""
     },
     {
